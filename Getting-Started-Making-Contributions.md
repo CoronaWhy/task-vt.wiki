@@ -3,7 +3,7 @@ This page covers how to land a pull request (PR) and other aspects of writing co
 ## Overview
 The general process for submitting code to a task-vt repository is as follows:
 
-1. Get matched to a task by one of the V&T team leads (@dnsosa). These tasks will come from the [CoronaWhy V&T Trello board](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics). Ask @dnsosa for access if you aren't on it yet. These Trello tasks will correspond to Github issues as well. Let @dnsosa know if you're having trouble finding the relevant issue.
+1. Get matched to a task by one of the V&T team leads. These tasks will come from the [CoronaWhy V&T Trello board](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics). Ask @dnsosa for access if you aren't on it yet. These Trello tasks will correspond to Github issues as well. Let @dnsosa know if you're having trouble finding the relevant issue.
 
 2. Create a branch to start working on your task
 
