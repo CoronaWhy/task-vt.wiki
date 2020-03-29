@@ -4,15 +4,18 @@
 2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
 3. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
 
-### 
+### Code practices
+
 1. [Best practices for data science code](https://www.kaggle.com/rtatman/six-steps-to-more-professional-data-science-code)
+2. [Best practices for creating a good analytics report](https://www.kaggle.com/jpmiller/creating-a-good-analytics-report)
 
 ### Kaggle Notebooks
 
 1. [Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)
 2. [Kaggle notebook with some independent drug exploration](https://www.kaggle.com/maria17/cord-19-explore-drugs-being-developed#Load-and-Clean-Data)
-3. [Original Kaggle call to join CoronaWhy](https://www.kaggle.com/arturkiulian/coronawhy-org-global-collaboration-join-slack)
-4. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
+3. [Another notebook with some independent v&t exploration](https://www.kaggle.com/mlconsult/summary-page-vaccines-and-therapeutics)
+4. [Original Kaggle call to join CoronaWhy](https://www.kaggle.com/arturkiulian/coronawhy-org-global-collaboration-join-slack)
+5. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
 
 ### NLP Resources
 
