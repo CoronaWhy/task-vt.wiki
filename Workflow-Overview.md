@@ -1,6 +1,6 @@
 # Overview
 
-This guide will summarize the proposed workflow for integrating our work together. The goal is to do the _greatest_ amount of parallelization and do _least_ amount of redundant work.
+This guide will summarize the proposed workflow for integrating our work together. The goal is to do the _greatest_ amount of parallelization and the _least_ amount of redundant work.
 
 
 ## Workflow 
