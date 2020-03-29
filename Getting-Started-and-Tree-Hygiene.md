@@ -29,7 +29,7 @@ Follow these steps to get started working on a new branch:
 - `git checkout -b name_of_your_branch`
 - Hack away!
 - `git status`
-- `git add files_to_add
+- `git add files_to_add`
 - `git commit -m "<your informative commit message>"`
 - `git push --set-upstream origin name_of_your_branch`
 
@@ -38,7 +38,7 @@ Follow these steps if you're working on an established branch:
 - `git checkout name_of_your_branch`
 - Hack away!
 - `git status`
-- `git add files_to_add
+- `git add files_to_add`
 - `git commit -m "<your informative commit message>"`
 - `git push name_of_your_branch`
 
