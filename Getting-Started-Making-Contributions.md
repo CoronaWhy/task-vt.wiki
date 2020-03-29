@@ -20,7 +20,7 @@ I repeat, **everything must be tested to get a PR**. Please follow the tips in t
 
 
 ### Using git
-Follow these steps to get started working on a new branch:
+Follow these steps to get started working on a **new** branch:
 
 - `git clone https://github.com/CoronaWhy/task-vt.git`
 - `git checkout -b name_of_your_branch`
@@ -30,7 +30,7 @@ Follow these steps to get started working on a new branch:
 - `git commit -m "<your informative commit message>"`
 - `git push --set-upstream origin name_of_your_branch`
 
-Follow these steps if you're working on an established branch:
+Follow these steps if you're working on an **existing** branch:
 
 - `git checkout name_of_your_branch`
 - Hack away!
