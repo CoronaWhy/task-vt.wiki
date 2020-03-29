@@ -5,7 +5,7 @@
 3. [Example of Kaggle contributions page](https://www.kaggle.com/covid-19-contributions)
 4. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
 
-## Shared Resources
+### Shared Resources
 1. [Shared datasets in CoronaWhy](https://www.kaggle.com/skylord/Coronawhy) - courtesy of Brandon Eychaner
 
 ### Code Practices
