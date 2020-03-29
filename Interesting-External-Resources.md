@@ -22,6 +22,7 @@
 ### NLP Resources
 
 1. [SpaCy Universe](https://spacy.io/universe) - modules for a variety of relevant NLP tasks in Python including relation extraction and negation detection
+2. [SciBite NER Annotations](https://github.com/SciBiteLabs/CORD19)
 
 ### Miscellaneous Resources
 
