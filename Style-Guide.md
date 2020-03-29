@@ -26,3 +26,6 @@ When you implement a new feature, write tests for it.
 If something isn’t tested, it is very likely to regress or to get "optimized away". If you want your code to remain in the codebase, you should make sure to test it.
 
 Don’t submit code with the promise to "write tests later". Just take the time to write the tests properly and completely in the first place.
+
+### PEP-8 
+We will be adhering to [PEP-8 standards](https://www.python.org/dev/peps/pep-0008/) as closely as possible. These are widely accepted standards for how good, clean code should look. Let's keep things tidy!
