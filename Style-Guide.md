@@ -20,9 +20,9 @@ This requires a different and equally important skill when designing APIs: not g
 
 An API is for life, not just for the one PR you are working on.
 
-##Philosophy
+## Philosophy
 
-###Lazy programming
+### Lazy programming
 
 Write what you need and no more, but when you write it, do it right.
 
