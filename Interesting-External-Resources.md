@@ -1,19 +1,20 @@
-## Project Management
+### Project Management
 
 1. [V&T Trello](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics)
 2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
+3. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
 
-## Kaggle Notebooks
+### Kaggle Notebooks
 
 1. [Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)
 2. [Kaggle notebook with some independent drug exploration](https://www.kaggle.com/maria17/cord-19-explore-drugs-being-developed#Load-and-Clean-Data)
 3. [Original Kaggle call to join CoronaWhy](https://www.kaggle.com/arturkiulian/coronawhy-org-global-collaboration-join-slack)
 4. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
 
-## NLP Resources
+### NLP Resources
 
 1. [SpaCy Universe](https://spacy.io/universe) - modules for a variety of relevant NLP tasks in Python including relation extraction and negation detection
 
-## Literature Examples
+### Literature Examples
 
 1. [Example of a computational (homology model based) paper for repurposing for COVID-19](https://chemrxiv.org/articles/Homology_Modeling_of_TMPRSS2_Yields_Candidate_Drugs_That_May_Inhibit_Entry_of_SARS-CoV-2_into_Human_Cells/12009582/1)
