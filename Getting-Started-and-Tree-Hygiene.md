@@ -3,39 +3,43 @@ This page covers how to land a pull request (PR) and other aspects of writing co
 ## Overview
 The general process for submitting code to a task-vt repository is as follows:
 
-1. Get matched to a task by one of the V&T team leads (@dnsosa). These tasks will come from the CoronaWhy V&T Trello board (link). Ask @dnsosa for access if you aren't on it yet. These Trello tasks will correspond to Github issues as well. Let @dnsosa know if you're having trouble finding the relevant issue.
+1. Get matched to a task by one of the V&T team leads (@dnsosa). These tasks will come from the [CoronaWhy V&T Trello board](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics). Ask @dnsosa for access if you aren't on it yet. These Trello tasks will correspond to Github issues as well. Let @dnsosa know if you're having trouble finding the relevant issue.
 
-2. Branch the repository on GitHub
+2. Create a branch to start working on your task
 
-3. If the work you are doing requires making some design decision, please solicit feedback from the V&T Task Force as you see necessary, and PLEASE document this as comprehensively (without being overly verbose!) in your docstrings and notebooks as applicable.
+3. If the work you are doing requires making some design decision, please solicit feedback from the V&T Task Force as you see necessary, and PLEASE document this as comprehensively as possible (without being overly verbose) in your docstrings and notebooks.
 
-4. Hack away! **Please make sure all code is tested**. We want to make sure everyone's code works well together and nothing breaks.
+4. Hack away! **Please make sure all code is tested**. For every new function you write please write a corresponding test function. Even if it's a silly test checking that things are the sizes/shapes you expect or that the right type is returned, this is still very useful and will save lots of time downstream.  We want to make sure everyone's code works well together and nothing breaks. Here is an example of a [function](https://github.com/CoronaWhy/task-vt/blob/master/example_test_function/nlp_utils.py) and a corresponding [test](https://github.com/CoronaWhy/task-vt/blob/master/example_test_function/nlp_utils_test.py). Please follow the naming convention that if your function is called `foo_bar.py`, the test function must be named `foo_bar_test.py` and placed in the same directory as `foo_bar.py`.
 
-I repeat, **everything must be tested to get a PR**. Please contact @dnsosa if you think your case warrants an exception to the testing rule.
+          I repeat, **everything must be tested to get a PR**. 
 
-Please follow the Style guide in the code you write (LINK HERE). This style guide gives best coding practices and enforces PEP-8 standards.
+          Please follow the tips in the [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide) and follow [PEP-8 standards](https://www.python.org/dev/peps/pep-0008/) as you write your code. 
 
-5. Submit this branch as a PR to the relevant task-vt repository. 
+5. Open a pull request for changes you made on your branch.
 
 6. Get your code reviewed by one of the reviewers.
 
-7. Make sure your PR passes all pre-commit tests. Wait to get the green-light from a coding reviewer admin before merging your changes.
+7. Make any changes that were requested during the review process.
 
-8. Watch post-commit tests on the dashboard to make sure everything passes. If anything goes wrong, revert your patch and study the problem.
 
 ### Using git
-Assuming your environment has been properly configured according to these instructions [LINK?], follow these steps to get started working on a patch [???]:
+Follow these steps to get started working on a new branch:
 
-- `git fetch upstream`
-- `git checkout upstream/master -b name_of_your_branch`
+- `git clone https://github.com/CoronaWhy/task-vt.git your_local_directory`
+- `git checkout -b name_of_your_branch`
 - Hack away!
-- `git commit -a -m "<your informative commit message>"`
-- `git push origin name_of_your_branch`
+- `git status`
+- `git add files_to_add
+- `git commit -m "<your informative commit message>"`
+- `git push --set-upstream origin name_of_your_branch`
+
+Follow these steps if you're working on an established branch:
+
+- `git checkout name_of_your_branch`
+- Hack away!
+- `git status`
+- `git add files_to_add
+- `git commit -m "<your informative commit message>"`
+- `git push name_of_your_branch`
 
 GitHub provides you with a link for submitting the pull request in the message output by git push.
-
-[INCLUDE NOTE ABOUT NOTEBOOKS]
-
-Please make sure all your patches have detailed commit messages explaining what the problem was and what the solution is.
-
-You must complete the Contributor License Agreement. You can do this online, and it only takes a minute. If you've never submitted code before, you must add your (or your organization's) name and contact info to the AUTHORS file. [NECESSARY?]
