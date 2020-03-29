@@ -5,8 +5,10 @@
 3. [Example of Kaggle contributions page](https://www.kaggle.com/covid-19-contributions)
 4. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
 
+## Shared Resources
+1. [Shared datasets in CoronaWhy](https://www.kaggle.com/skylord/Coronawhy) - courtesy of Brandon Eychaner
 
-### Code practices
+### Code Practices
 
 1. [Best practices for data science code](https://www.kaggle.com/rtatman/six-steps-to-more-professional-data-science-code)
 2. [Best practices for creating a good analytics report](https://www.kaggle.com/jpmiller/creating-a-good-analytics-report)
@@ -30,6 +32,7 @@
 ### Miscellaneous Resources
 
 1. [Corona Data Scraper](https://coronadatascraper.com/#home)
+2. [Pathway extraction from figures](https://github.com/wikipathways/cord-19)
 
 ### Literature
 
