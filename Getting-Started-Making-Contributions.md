@@ -1,4 +1,4 @@
-This page covers how to land a pull request (PR) and other aspects of writing code for task-vt other than the actual writing of the code. For guidance on designing APIs, documenting, and formatting your code, see the [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide).
+This page covers how to land a Pull Request (PR) and other aspects of writing code for task-vt other than the actual writing of the code. For guidance on designing APIs, documenting, and formatting your code, see the [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide).
 
 ## Overview
 The general process for submitting code to a task-vt repository is as follows:
