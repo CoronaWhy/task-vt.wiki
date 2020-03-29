@@ -3,7 +3,7 @@
 
 This document describes a few principles of style for work related to the V&T Task Force.
 
-The primary goal of these style guidelines is to improve code readability so that everyone, whether reading the code for the first time or maintaining it for years, can quickly determine what the code does. Secondary goals are to design systems that are simple, to increase the likelihood of catching bugs quickly, and avoiding arguments when there are disagreements over subjective matters.
+The primary goal of these style guidelines is to improve code readability so that everyone, whether reading the code for the first time or maintaining it for the future, can quickly determine what the code does. Secondary goals are to design systems that are simple, to increase the likelihood of catching bugs quickly, and avoiding arguments when there are disagreements over subjective matters.
 
 
 ## A word on designing APIs
