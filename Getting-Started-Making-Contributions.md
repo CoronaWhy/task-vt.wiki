@@ -11,9 +11,9 @@ The general process for submitting code to a task-vt repository is as follows:
 
 4. Hack away! **Please make sure all code is tested**. For every new function you write please write a corresponding test function. Even if it's a silly test checking that things are the sizes/shapes you expect or that the right type is returned, this is still very useful and will save lots of time downstream.  We want to make sure everyone's code works well together and nothing breaks. Here is an example of a [function](https://github.com/CoronaWhy/task-vt/blob/master/example_test_function/nlp_utils.py) and a corresponding [test](https://github.com/CoronaWhy/task-vt/blob/master/example_test_function/nlp_utils_test.py). Please follow the naming convention that if your function is called `foo_bar.py`, the test function must be named `foo_bar_test.py` and placed in the same directory as `foo_bar.py`.
 
-  -- I repeat, **everything must be tested to get a PR**. 
+  --> I repeat, **everything must be tested to get a PR**. 
 
-  -- Please follow the tips in the [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide) and follow [PEP-8 standards](https://www.python.org/dev/peps/pep-0008/) as you write your code. 
+  --> Please follow the tips in the [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide) and follow [PEP-8 standards](https://www.python.org/dev/peps/pep-0008/) as you write your code. 
 
 5. Open a pull request for changes you made on your branch.
 
