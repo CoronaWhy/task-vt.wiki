@@ -32,7 +32,7 @@ When you do implement a feature, implement it the right way. Avoid workarounds. 
 
 You may hear team members say "embrace the yak shave!". This is an encouragement to take on the larger effort necessary to perform a proper fix for a problem rather than just applying a band-aid.
 
-###Write Test, Find Bug
+### Write Test, Find Bug
 When you fix a bug, first write a test that fails, then fix the bug and verify the test passes.
 
 When you implement a new feature, write tests for it.
