@@ -25,7 +25,7 @@
 
 ### Miscellaneous Resources
 
-1. [Corona Scraper](https://coronadatascraper.com/#home)
+1. [Corona Data Scraper](https://coronadatascraper.com/#home)
 
 ### Literature Examples
 
