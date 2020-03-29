@@ -1,3 +1,8 @@
+## Project Management
+
+1. [V&T Trello](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics)
+2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
+
 ## Kaggle Notebooks
 
 1. [Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)
