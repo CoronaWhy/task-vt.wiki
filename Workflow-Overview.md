@@ -12,7 +12,7 @@ The main Therapeutic task (Task 1T) consists of producing these [3 deliverables]
 
 We will be following these guidelines:
 - Define functions and classes outside of your notebooks. Put these functions and classes in logical places that could be shared with others
-- Write test functions for each function you write (more on that [in the next notebook](LINK!!))
+- Write test functions for each function you write (more on that [in the next notebook](https://github.com/CoronaWhy/task-vt/wiki/Getting-Started-Making-Contributions))
 - Each notebook that you create should be like a mini-pipeline. It has inputs and outputs. The notebook has the benefit of nice inline visualizations and is a great place to conduct analyses. Again, think of a notebook as a pipeline and only call functions defined somewhere else so that your data "flows" through it, with corresponding analyses/visualizations.
 
 To repeat:
