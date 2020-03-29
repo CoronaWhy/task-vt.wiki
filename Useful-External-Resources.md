@@ -19,9 +19,8 @@
 2. [Kaggle notebook with some independent drug exploration](https://www.kaggle.com/maria17/cord-19-explore-drugs-being-developed#Load-and-Clean-Data)
 3. [Another notebook with some independent v&t exploration](https://www.kaggle.com/mlconsult/summary-page-vaccines-and-therapeutics)
 4. [Original Kaggle call to join CoronaWhy](https://www.kaggle.com/arturkiulian/coronawhy-org-global-collaboration-join-slack)
-5. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
-6. [Embeddings from abstracts](https://www.kaggle.com/jonathanbesomi/cord-19-embeddings-from-abstracts-with-spacy/)
-7. [Parse the full body text and clean up](https://www.kaggle.com/xhlulu/cord-19-eda-parse-json-and-generate-clean-csv#Biorxiv:-body-text)
+5. [Embeddings from abstracts](https://www.kaggle.com/jonathanbesomi/cord-19-embeddings-from-abstracts-with-spacy/)
+6. [Parse the full body text and clean up](https://www.kaggle.com/xhlulu/cord-19-eda-parse-json-and-generate-clean-csv#Biorxiv:-body-text)
 
 
 ### NLP Resources
@@ -33,6 +32,7 @@
 
 1. [Corona Data Scraper](https://coronadatascraper.com/#home)
 2. [Pathway extraction from figures](https://github.com/wikipathways/cord-19)
+3. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
 
 ### Literature
 
