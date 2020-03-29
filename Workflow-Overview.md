@@ -6,7 +6,7 @@ This guide will summarize the proposed workflow for integrating our work togethe
 ## Workflow 
 
 This image is a summary of the current directory structure:
-![alt text]()
+![alt text](https://github.com/CoronaWhy/task-vt/blob/master/misc/images/task_vt_directory_structure.png)
 
 The main Therapeutic task (Task 1T) consists of producing these [3 deliverables](https://docs.google.com/spreadsheets/d/16kYZPYFMR2n4EcLXexVz-lZee03ofZNEVe-8ke-Os4U/edit#gid=1608970502). The master pipeline for running everything and generating these outputs will be found at `main_pipeline/MAIN_PIPELINE.ipynb`. This task has been broken down into subtasks in the above spreadsheet, and each subtask (Subtask 1T.*) has a corresponding directory. Within each of these 4 directories the structure is identical: a directory for notebooks and a script for helper functions. 
 
