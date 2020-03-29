@@ -29,7 +29,7 @@ Assuming your environment has been properly configured according to these instru
 - `git fetch upstream`
 - `git checkout upstream/master -b name_of_your_branch`
 - Hack away!
-- `git commit -a -m "<your informative commit message>"
+- `git commit -a -m "<your informative commit message>"`
 - `git push origin name_of_your_branch`
 
 GitHub provides you with a link for submitting the pull request in the message output by git push.
