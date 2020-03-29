@@ -21,7 +21,9 @@ This requires a different and equally important skill when designing APIs: not g
 An API is for life, not just for the one PR you are working on.
 
 ##Philosophy
+
 ###Lazy programming
+
 Write what you need and no more, but when you write it, do it right.
 
 Avoid implementing features you don’t need. You can’t design a feature without knowing what the constraints are. Implementing features "for completeness" results in unused code that is expensive to maintain, learn about, document, test, etc.
