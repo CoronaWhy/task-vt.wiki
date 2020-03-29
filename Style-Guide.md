@@ -1,6 +1,3 @@
-
-(adapted from https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo)
-
 # Overview
 
 
