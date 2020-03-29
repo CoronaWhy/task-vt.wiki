@@ -10,3 +10,4 @@ Please see the following sub-guides in order:
 3. [Getting Started Making Contributions](https://github.com/CoronaWhy/task-vt/wiki/Getting-Started-and-Tree-Hygiene)
 4. [Style Guide](https://github.com/CoronaWhy/task-vt/wiki/Style-Guide)
 
+(Source: these onboarding guides are inspired by the [Flutter](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo) open source project)
