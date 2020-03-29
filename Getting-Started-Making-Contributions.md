@@ -25,7 +25,7 @@ The general process for submitting code to a task-vt repository is as follows:
 ### Using git
 Follow these steps to get started working on a new branch:
 
-- `git clone https://github.com/CoronaWhy/task-vt.git your_local_directory`
+- `git clone https://github.com/CoronaWhy/task-vt.git`
 - `git checkout -b name_of_your_branch`
 - Hack away!
 - `git status`
