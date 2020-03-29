@@ -31,3 +31,4 @@
 ### Literature Examples
 
 1. [Example of a computational (homology model based) paper for repurposing for COVID-19](https://chemrxiv.org/articles/Homology_Modeling_of_TMPRSS2_Yields_Candidate_Drugs_That_May_Inhibit_Entry_of_SARS-CoV-2_into_Human_Cells/12009582/1)
+2. [Massive experimental effort to discover novel COVID-relevant protein-protein interactions (PPIs)](https://www.biorxiv.org/content/10.1101/2020.03.22.002386v1.full.pdf)
