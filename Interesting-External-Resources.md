@@ -2,7 +2,9 @@
 
 1. [V&T Trello](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics)
 2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
-3. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
+3. [Example of Kaggle contributions page](https://www.kaggle.com/covid-19-contributions)
+4. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
+
 
 ### Code practices
 
@@ -20,6 +22,10 @@
 ### NLP Resources
 
 1. [SpaCy Universe](https://spacy.io/universe) - modules for a variety of relevant NLP tasks in Python including relation extraction and negation detection
+
+### Miscellaneous Resources
+
+1. [Corona Scraper](https://coronadatascraper.com/#home)
 
 ### Literature Examples
 
