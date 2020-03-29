@@ -1,5 +1,4 @@
-### Task V&T Team Core Values
-=============================
+# Task V&T Team Core Values
 
 ## Synthesize actionable knowledge of therapeutics and vaccine therapies for end-users
 The key words are _synthesize_ and _actionable_
