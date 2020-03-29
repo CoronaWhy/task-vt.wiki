@@ -15,5 +15,4 @@ We will be following these guidelines:
 - Write test functions for each function you write (more on that [in the next notebook](https://github.com/CoronaWhy/task-vt/wiki/Getting-Started-Making-Contributions))
 - Each notebook that you create should be like a mini-pipeline. It has inputs and outputs. The notebook has the benefit of nice inline visualizations and is a great place to conduct analyses. Again, think of a notebook as a pipeline and only call functions defined somewhere else so that your data "flows" through it, with corresponding analyses/visualizations.
 
-To repeat:
 **The most important thing here is to define your functions/classes outside of your notebooks, and put them in logical places like `helper_functions.py` or other scripts within each Subtask directory**.
