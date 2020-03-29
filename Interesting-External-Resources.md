@@ -4,6 +4,9 @@
 2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
 3. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
 
+### 
+1. [Best practices for data science code](https://www.kaggle.com/rtatman/six-steps-to-more-professional-data-science-code)
+
 ### Kaggle Notebooks
 
 1. [Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)
