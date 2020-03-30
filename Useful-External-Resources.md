@@ -9,6 +9,7 @@
 
 ### Shared Resources
 1. [Shared datasets in CoronaWhy](https://www.kaggle.com/skylord/Coronawhy) - courtesy of Brandon Eychaner
+2. [A compiled collection of resources for biomedical relation extraction](https://docs.google.com/document/d/1T61ZVn9r6qoq5kIp5TRjLLI583S0C-IqNu73UWZBZXU/mobilebasic)
 
 ### Code Practices
 
