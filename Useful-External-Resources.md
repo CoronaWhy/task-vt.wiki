@@ -1,3 +1,5 @@
+[CoronaWhy General External Resources (an Awesome-List)](https://github.com/CoronaWhy/awesome-CoronaWhy)
+
 ### Project Management
 
 1. [V&T Trello](https://trello.com/b/iHrEiwZh/task-vaccines-and-therapeutics)
