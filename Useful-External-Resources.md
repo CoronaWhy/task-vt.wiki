@@ -22,11 +22,14 @@
 5. [Embeddings from abstracts](https://www.kaggle.com/jonathanbesomi/cord-19-embeddings-from-abstracts-with-spacy/)
 6. [Parse the full body text and clean up](https://www.kaggle.com/xhlulu/cord-19-eda-parse-json-and-generate-clean-csv#Biorxiv:-body-text)
 
-
 ### NLP Resources
 
 1. [SpaCy Universe](https://spacy.io/universe) - modules for a variety of relevant NLP tasks in Python including relation extraction and negation detection
 2. [SciBite NER Annotations](https://github.com/SciBiteLabs/CORD19)
+
+### Biology Resources
+
+1. [COVID-19 Cell Atlas](https://www.covid19cellatlas.org/)
 
 ### Miscellaneous Resources
 
