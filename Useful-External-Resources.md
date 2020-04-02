@@ -18,7 +18,7 @@
 
 ### Kaggle Notebooks
 
-1. [Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)
+1. ~[Brandon's pre-processing notebook](https://www.kaggle.com/skylord/covid19-pre-processing-pipeline)~ [possibly depricated]
 2. [Kaggle notebook with some independent drug exploration](https://www.kaggle.com/maria17/cord-19-explore-drugs-being-developed#Load-and-Clean-Data)
 3. [Another notebook with some independent v&t exploration](https://www.kaggle.com/mlconsult/summary-page-vaccines-and-therapeutics)
 4. [Original Kaggle call to join CoronaWhy](https://www.kaggle.com/arturkiulian/coronawhy-org-global-collaboration-join-slack)
