@@ -34,6 +34,7 @@
 
 1. [COVID-19 Cell Atlas](https://www.covid19cellatlas.org/)
 2. [Vaccines and therapeutics tracker](https://milkeninstitute.org/covid-19-tracker)
+3. [Open clinical trials](https://www.quiverquant.com/covidtreatments/)
 
 ### Miscellaneous Resources
 
