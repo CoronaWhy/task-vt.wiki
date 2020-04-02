@@ -38,9 +38,10 @@
 
 ### Miscellaneous Resources
 
-1. [Corona Data Scraper](https://coronadatascraper.com/#home)
-2. [Pathway extraction from figures](https://github.com/wikipathways/cord-19)
-3. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
+1. [A covid literature knowledge graph](https://covidgraph.org/#how-to-help) 
+2. [Corona Data Scraper](https://coronadatascraper.com/#home)
+3. [Pathway extraction from figures](https://github.com/wikipathways/cord-19)
+4. [MIT Open Source COVID repurposing challenging](https://www.aicures.mit.edu/data) - features some interesting datasets and points to other good resources
 
 ### Literature
 
