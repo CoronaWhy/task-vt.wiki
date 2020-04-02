@@ -27,7 +27,7 @@
 
 ### NLP Resources
 
-1. [A "Covid" pre-trained BERT model](https://huggingface.co/deepset/covid_bert_base)
+1. [A covid pre-trained BERT model for NLI](https://huggingface.co/gsarti/covidbert-nli)
 2. [SpaCy Universe](https://spacy.io/universe) - modules for a variety of relevant NLP tasks in Python including relation extraction and negation detection
 3. [SciBite NER Annotations](https://github.com/SciBiteLabs/CORD19)
 
