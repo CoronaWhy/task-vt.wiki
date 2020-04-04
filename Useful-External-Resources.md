@@ -6,6 +6,7 @@
 2. [Vaccine-related tasks spreadsheet](https://docs.google.com/spreadsheets/d/1WuNWTBfGMROp_hjK6Kc8QmgCB0ysASDFdv2wtOfbyGc/edit#gid=255310055)
 3. [Example of Kaggle contributions page](https://www.kaggle.com/covid-19-contributions)
 4. [CoronaWhy General Trello](https://trello.com/b/y4odX7yZ/covid-19-global-team)
+5. [Projected Deliverable Final Notebook Template](https://www.kaggle.com/arturkiulian/coronawhy-org-task-risk-factors)
 
 ### Shared Resources
 1. [Shared datasets in CoronaWhy](https://www.kaggle.com/skylord/Coronawhy) - courtesy of Brandon Eychaner
